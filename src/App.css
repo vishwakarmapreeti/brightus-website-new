@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  color: #333;
+  line-height: 1.6;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+
+
+
+
+/* Reset default spacing */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Optional: apply to all elements */
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* Base styles (default scaling 100%) */
+/* html {
+  zoom: 100%;
+} */
+
+/* For 1920x1080 users who want 125% scaling */
+/* @media screen and (min-width: 1900px) and (min-height: 1000px) {
+  html {
+    zoom: 125%; 
+  }
+} */
